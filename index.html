@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O Começo – E-book</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }body {
+  background: #ffffff;
+  color: #222;
+  line-height: 1.6;
+}
+
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+              url('o-comeco.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.cta-btn {
+  background: #00c2a8;
+  color: #fff;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: #009e89;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.description {
+  font-size: 1.05rem;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.benefit {
+  background: #f7f7f7;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.benefit h3 {
+  margin-bottom: 10px;
+  color: #00a896;
+}
+
+.final-cta {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.final-cta h2 {
+  margin-bottom: 20px;
+}
+
+footer {
+  background: #000;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2.2rem; }
+}
+
+  </style>
+</head>
+<body>
+<script>
+// Contador inteligente (reinicia a cada visita)
+let minutes = 14;
+let seconds = 59;
+setInterval(() => {
+  const el = document.getElementById('contador');
+  if(!el) return;
+  if(seconds === 0){ minutes--; seconds = 59; } else { seconds--; }
+  if(minutes < 0){ minutes = 14; seconds = 59; }
+  el.innerText = `${minutes.toString().padStart(2,'0')}:${seconds.toString().padStart(2,'0')}`;
+}, 1000);
+</script>  <div class="hero">
+    <div class="hero-content">
+      <h1>O COMEÇO</h1>
+      <p><strong>Você não está atrasado.</strong> Mas continuar adiando pode custar caro.</p>
+      <p>
+        Um e-book para quem sente que a vida está passando rápido demais
+        e percebe que pequenas decisões estão moldando silenciosamente o futuro.
+      </p>
+      <p style="color:#ffd166; font-weight:bold;">⏳ Oferta expira em <span id="contador">15:00</span></p>
+      <div style="margin-top:15px; font-size:1.1rem;">
+        <p><strong>Referência alta:</strong> <del>R$97</del></p>
+        <p><strong>Preço justo:</strong> <span style="color:#00ffd0; font-weight:bold;">R$40,27</span></p>
+        <p><strong>Oferta imperdível:</strong> <span style="color:#ffd166; font-weight:bold;">R$27</span> <em>(por tempo limitado)</em></p>
+      </div>
+      <a href="https://checkout.escalepay.com/1203650" class="cta-btn">Quero Começar Agora</a>
+    </div>
+  </div>  <section>
+    <h2>Sobre o e-book</h2>
+    <p class="description">
+      <strong>O COMEÇO</strong> não é um livro de leitura apressada.
+      É um convite à pausa.
+      <br><br>
+      Ao longo das páginas, o leitor encontra histórias longas, profundas e humanas,
+      inspiradas em situações reais do cotidiano — família, trabalho, relacionamentos,
+      orgulho, perdão, tempo e recomeços.
+      <br><br>
+      Cada história mostra como escolhas simples, muitas vezes ignoradas,
+      podem carregar consequências duradouras.
+    </p>
+  </section>  <section>
+    <h2>🌱 O que este e-book traz de bom</h2>
+    <div class="benefits">
+      <div class="benefit">
+        <h3>✔️ Consciência emocional</h3>
+        <p>Ajuda o leitor a identificar padrões invisíveis que sabotam decisões todos os dias.</p>
+      </div>
+      <div class="benefit">
+        <h3>✔️ Reflexão profunda</h3>
+        <p>Não termina quando a história acaba — ela continua dentro de você.</p>
+      </div>
+      <div class="benefit">
+        <h3>✔️ Identificação real</h3>
+        <p>Você vai se enxergar nos personagens mais do que imagina.</p>
+      </div>
+      <div class="benefit">
+        <h3>✔️ Leitura transformadora</h3>
+        <p>Não ensina fórmulas mágicas. Desperta consciência — e isso muda tudo.</p>
+      </div>
+      <div class="benefit">
+        <h3>✔️ Conexão com a vida real</h3>
+        <p>Você entende por que precisa escolher melhor antes que seja tarde.</p>
+      </div>
+    </div>
+  </section>  <section>
+    <h2>🧠 Para quem é / Para quem não é</h2>
+    <div class="benefits">
+      <div class="benefit">
+        <h3>✔️ Este livro é para você se:</h3>
+        <p>✔️ Sente que vive no automático<br>✔️ Já se arrependeu de escolhas passadas<br>✔️ Quer refletir sem promessas vazias<br>✔️ Busca sentido, não atalhos</p>
+      </div>
+      <div class="benefit">
+        <h3>❌ Este livro NÃO é para você se:</h3>
+        <p>❌ Procura frases prontas de motivação<br>❌ Quer fórmulas rápidas de sucesso<br>❌ Não gosta de refletir sobre a própria vida</p>
+      </div>
+    </div>
+  </section>  <section>
+    <h2>⭐ O que leitores dizem</h2>
+    <div class="benefits">
+      <div class="benefit">
+        <p>“Eu comecei achando que era só mais um livro… terminei revendo decisões que tomei há anos.”</p>
+        <strong>— Marcos, 34 anos</strong>
+      </div>
+      <div class="benefit">
+        <p>“Cada história parecia falar diretamente comigo. Doeu. Mas foi necessário.”</p>
+        <strong>— Ana, 41 anos</strong>
+      </div>
+      <div class="benefit">
+        <p>“Não é um livro confortável. É um livro honesto.”</p>
+        <strong>— Ricardo, 29 anos</strong>
+      </div>
+    </div>
+  </section>  <div class="final-cta" id="comprar">
+    <h2>Este pode ser o seu recomeço</h2>
+    <p style="max-width:600px; margin:0 auto 30px;">
+      Se algo dentro de você sente que é hora de parar, refletir e escolher diferente,
+      este livro foi feito para você.
+    </p>
+    <a href="https://checkout.escalepay.com/1203650" class="cta-btn">Acessar O COMEÇO</a>
+  </div>  <footer>
+    © 2026 – O Começo | Todos os direitos reservados
+  </footer></body>
+</html>
